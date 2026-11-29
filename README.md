@@ -1,7 +1,6 @@
 # Pacific City Recompiled launcher
 
-The launcher for the [Crackdown](https://github.com/pacific-city-recompiled/crackdown-recomp) and
-[Crackdown 2](https://github.com/pacific-city-recompiled/crackdown-2-recomp) PC recompilations: game file install
+The modified launcher for the Crackdown 2 PC recompilation: game file install
 (disc image or extracted folder, title update, DLC, all checked file by file), settings, save profiles,
 Archipelago and co-op. It ships no game data; players supply their own dump.
 

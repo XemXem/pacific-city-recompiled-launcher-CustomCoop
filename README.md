@@ -1,4 +1,4 @@
-# Pacific City Recompiled launcher
+# Modified Pacific City Recompiled launcher
 
 The modified launcher for the Crackdown 2 PC recompilation: game file install
 (disc image or extracted folder, title update, DLC, all checked file by file), settings, save profiles,
